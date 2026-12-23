@@ -12,7 +12,7 @@ python -m http.server 8000
 
 ## Update content
 
-- Edit `index.html` to update project descriptions, feature statuses, skills, and contact links.
+- Edit `index.html` to update project descriptions, skills, and contact links.
 - The project visuals use illustrative data. Add project repository or demo links when you have public URLs.
 - The contact section links to LinkedIn and email.
 - Adjust the color palette and other design variables at the top of `css/style.css`.
